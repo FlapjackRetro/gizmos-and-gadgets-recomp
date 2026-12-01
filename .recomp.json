@@ -1,0 +1,19 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Super Solvers: Gizmos & Gadgets",
+  "wikidata": "Q5565937",
+  "system": "PC (DOS)",
+  "type": "recomp",
+  "original": { "region": "USA", "revision": "1.0" },
+  "project": "Gizmos & Gadgets Recompiled",
+  "status": "playable",
+  "targets": ["Windows", "Linux"],
+  "toolchain": "Pcrecomp",
+  "approach": "Static recompilation of the 16-bit DOS binary to C, linked against a runtime that stands in for DOS, the BIOS and the PC hardware, with SDL2 for window and input",
+  "maintainers": [{ "name": "FlapjackRetro", "link": "https://github.com/FlapjackRetro" }],
+  "help": [
+    "Replace lifted functions with readable C",
+    "Testing and packaging Windows and macOS builds"
+  ],
+  "notes": "All 1,346 functions lift to C and compile. Reaches the title, intro, Sign In, Technology Center, blueprints, assembly room, warehouse (walking, jumping, doors) and door puzzles; OPL2 FM music and effects via emu8950. Runs on Linux and Windows x64; macOS untested. Built on pcrecomp. Bring your own ssg.exe and data files."
+}
